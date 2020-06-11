@@ -7,7 +7,7 @@ In the future, NDI may have a strict controlled vocabulary. At present, we have 
 
 
 Eve Marder Lab, Brandeis:    marderlab.brandeis
-katzlab.brandeis
-jadhavlab.brandeis
-vhlab.org
+Don Katz Lab, Brandeis:      katzlab.brandeis
+Shantanu Jadhav Lab, Brandeis: jadhavlab.brandeis
+Steve Van Hooser Lab, Brandeis: vhlab.org
 
