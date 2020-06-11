@@ -5,7 +5,6 @@ In the future, NDI may have a strict controlled vocabulary. At present, we have 
 
 ## Lab identifiers:
 
-
 Eve Marder Lab, Brandeis:    marderlab.brandeis
 Don Katz Lab, Brandeis:      katzlab.brandeis
 Shantanu Jadhav Lab, Brandeis: jadhavlab.brandeis
