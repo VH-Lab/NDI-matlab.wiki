@@ -2,8 +2,21 @@
 
 Core fields:
 
-| id | session_id | name | type | datestamp | version | dependencies | class.definition | class.validation | class.name | class.property_list_name | class.version | class.superclasses |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| fieldname | description | comments | 
+| --- | --- | --- |
+| id | | | 
+| session_id | | |
+| name | |
+| type | |
+| datestamp | | |
+| version | |
+| dependencies | | | 
+| class.definition | | 
+| class.validation | |
+| class.name | | |
+| class.property_list_name | | |
+| class.version | | | 
+| class.superclasses | | | 
 
 
 Other field:
