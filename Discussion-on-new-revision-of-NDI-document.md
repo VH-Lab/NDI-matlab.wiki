@@ -10,13 +10,13 @@ Core fields:
 | type | |
 | datestamp | | |
 | version | |
-| dependencies | | | 
-| class.definition | | 
-| class.validation | |
+| dependencies | An array of structures with entries "name" and "ID" | | 
+| class.definition | URL of the definition for this document | 
+| class.validation | URL of the schema validation for this document |
 | class.name | | |
 | class.property_list_name | | |
 | class.version | | | 
-| class.superclasses | | | 
+| class.superclasses.definitions | URLs of definitions of the superclasses that comprise this document | | 
 
 
 Other field:
