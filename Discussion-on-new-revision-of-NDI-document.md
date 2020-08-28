@@ -2,7 +2,7 @@
 
 Core fields:
 
-| fieldname | description | comments | 
+| Property | description | comments | 
 | --- | --- | --- |
 | id | | | 
 | session_id | | |
@@ -21,5 +21,5 @@ Core fields:
 
 Other field:
 
-*Properties*
-
+| Property | description | comments |
+| Properties | JSON data with the other properties of the document | |
