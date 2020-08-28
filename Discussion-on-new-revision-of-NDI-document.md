@@ -22,4 +22,5 @@ Core fields:
 Other field:
 
 | Property | description | comments |
+| --- | --- | --- |
 | Properties | JSON data with the other properties of the document | |
