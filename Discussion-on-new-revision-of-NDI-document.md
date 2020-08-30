@@ -10,7 +10,7 @@ Core fields:
 | type | A string name for the user | ASCII string | |
 | datestamp | Time of document creation | ISO-8601 date string, time zone must be UTC leap seconds |
 | version | Version of database document | ndi_id | This probably needs to be an ndi_id to help with merging branches where 2 users have modified the same database entry (otherwise, might have two copies of "n+1" that need to be dealt with); ndi_ids sort by time alphabetically, so the time would be a means of differentiating them | 
-| dependencies | An array of structures with entries "name" and "ID" | | 
+| dependencies | An array of structures with entries "name" and "ID" and "version" | | 
 | class.definition | NDI_definition_location of the definition for this document | | |
 | class.validation | NDI_schema_location of the schema validation for this document | | |
 | class.name | | | 
