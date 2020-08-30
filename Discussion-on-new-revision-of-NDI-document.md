@@ -9,7 +9,7 @@ Core fields:
 | name | A string name for the user | ASCII string | |
 | type | A string name for the user | ASCII string | |
 | datestamp | | ISO-8601 date string, time zone must be UTC leap seconds |
-| version | Version of database document | This probably needs to be  | 
+| version | Version of database document | ndi_id | This probably needs to be an ndi_id to help with merging branches where 2 users have modified the same database entry  | 
 | dependencies | An array of structures with entries "name" and "ID" | | 
 | class.definition | NDI_definition_location of the definition for this document | | |
 | class.validation | NDI_schema_location of the schema validation for this document | | |
