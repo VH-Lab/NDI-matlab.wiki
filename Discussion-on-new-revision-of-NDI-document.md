@@ -8,7 +8,7 @@ Core fields:
 | session_id | A globally unique identifier for the experimental session | ndi_id | |
 | name | A string name for the user | ASCII string | |
 | type | A string name for the user | ASCII string | |
-| datestamp | | ISO-8601 date string, time zone must be UTC leap seconds |
+| datestamp | Time of document creation | ISO-8601 date string, time zone must be UTC leap seconds |
 | version | Version of database document | ndi_id | This probably needs to be an ndi_id to help with merging branches where 2 users have modified the same database entry  | 
 | dependencies | An array of structures with entries "name" and "ID" | | 
 | class.definition | NDI_definition_location of the definition for this document | | |
