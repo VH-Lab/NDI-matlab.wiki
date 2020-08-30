@@ -3,7 +3,7 @@
 Core fields:
 
 | Property | description | datatype | comments | 
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | id | A globally unique identifier for the document | ndi_id |  |
 | session_id | A globally unique identifier for the experimental session | ndi_id | |
 | name | A string name for the user | ASCII string | |
