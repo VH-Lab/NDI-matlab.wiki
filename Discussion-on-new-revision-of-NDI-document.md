@@ -2,21 +2,21 @@
 
 Core fields:
 
-| Property | description | comments | 
+| Property | description | datatype | comments | 
 | --- | --- | --- |
-| id | | | 
-| session_id | | |
-| name | |
-| type | |
-| datestamp | | |
-| version | |
+| id | A globally unique identifier for the document | ndi_id |  |
+| session_id | A globally unique identifier for the experimental session | ndi_id | |
+| name | A string name for the user | ASCII string | |
+| type | A string name for the user | ASCII string | |
+| datestamp | | ISO-8601 date string, time zone must be UTC leap seconds |
+| version | Version of database document | This probably needs to be  | 
 | dependencies | An array of structures with entries "name" and "ID" | | 
-| class.definition | URL of the definition for this document | 
-| class.validation | URL of the schema validation for this document |
-| class.name | | |
+| class.definition | NDI_definition_location of the definition for this document | | |
+| class.validation | NDI_schema_location of the schema validation for this document | | |
+| class.name | | | 
 | class.property_list_name | | |
 | class.version | | | 
-| class.superclasses.definitions | URLs of definitions of the superclasses that comprise this document | | 
+| class.superclasses.definitions | NDI_definition_location of definitions of the superclasses that comprise this document | | |
 
 
 Other field:
