@@ -10,7 +10,7 @@ Core fields:
 | type | A string name for the user | ASCII string | Does not need to be unique. |
 | datestamp | Time of document creation | ISO-8601 date string, time zone must be UTC leap seconds | Technically this is redundant with ndi_id but it is human-readable. | 
 | version | Version of database document | ndi_id | This probably needs to be an ndi_id to help with merging branches where 2 users have modified the same database entry (otherwise, might have two copies of "n+1" that need to be dealt with); ndi_ids sort by time alphabetically, so the time would be a means of differentiating them | 
-| dependencies | An array of structures with entries "name" and "ID" and "version" | | 
+| depends_on | Lists all documents that this document "depends_on" | An array of structures with entries "name" and "ID" and "version" | 
 | class.definition | NDI_definition_location of the definition for this document | | |
 | class.validation | NDI_schema_location of the schema validation for this document | | |
 | class.name | Name of this document class | | 
@@ -25,3 +25,18 @@ Other field:
 | Property | description | comments |
 | --- | --- | --- |
 | Properties | JSON data with the other properties of the document | Must have field class.property_list_name for this class and all super classes |
+
+
+
+
+
+## Discussion:
+
+- **Cross-database reference**: How to do it best? Referencing isn't the problem, but resolving links is.
+- **When do we validate?**: At creation? At another step, such as committing?
+- **Dependencies**: How to handle situation where a document that another document depends on is updated to a new version?
+
+
+
+
+
