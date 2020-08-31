@@ -13,9 +13,9 @@ Core fields:
 | dependencies | An array of structures with entries "name" and "ID" and "version" | | 
 | class.definition | NDI_definition_location of the definition for this document | | |
 | class.validation | NDI_schema_location of the schema validation for this document | | |
-| class.name | | | 
-| class.property_list_name | | |
-| class.version | | | 
+| class.name | Name of this document class | | 
+| class.property_list_name | String that describes the Property list that is provided by this class | JSON property name string |
+| class.version | Version of this class definition | Version number | 
 | class.superclasses.definition | Array of NDI_definition_locations of definitions of the superclasses that comprise this document | Array of NDI_definition strings | |
 | class.superclasses.version | Array of versions of the superclasses that comprise this document | Array of version strings | |
 
