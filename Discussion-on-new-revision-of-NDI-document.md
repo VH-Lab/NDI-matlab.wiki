@@ -4,8 +4,8 @@ Core fields:
 
 | Property | description | datatype | comments | 
 | --- | --- | --- | --- |
-| id | A globally unique identifier for the document | ndi_id |  |
-| session_id | A globally unique identifier for the experimental session | ndi_id | |
+| id | A globally unique identifier for the document | ndi_id | Once made, this never changes; even if version is updated. |
+| session_id | A globally unique identifier for the experimental session | ndi_id |  Once made, this never changes; even if version is updated. |
 | name | A string name for the user | ASCII string | Does not need to be unique. The id, session_id, and version confer uniqueness. (Some subtypes may have conditions for name uniqueness; for example, daq_systems must have a unique name. But this is not a database-level requirement.)|
 | type | A string name for the user | ASCII string | Does not need to be unique. |
 | datestamp | Time of document creation or modification (that is, it is updated when version is updated) | ISO-8601 date string, time zone must be UTC leap seconds | Human readable. | 
