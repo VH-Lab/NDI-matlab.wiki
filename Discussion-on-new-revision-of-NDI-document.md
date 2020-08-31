@@ -27,8 +27,11 @@ Other field:
 | Properties | JSON data with the other properties of the document | Must have field class.property_list_name for this class and all super classes |
 
 
+## Meta-behavior:
 
-
+- A database has a "commit" state; this can be "none" or a unique identifier of a specific commit (ndi_id).
+- If a document is deleted, its dependencies must be deleted, too.
+- Once a database is "crystallized / committed", then deleting the document just removes it and all its dependent-documents from the commit. (They won't show up in searches or document requests.)
 
 ## Discussion:
 
