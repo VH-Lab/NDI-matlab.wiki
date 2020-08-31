@@ -16,7 +16,8 @@ Core fields:
 | class.name | | | 
 | class.property_list_name | | |
 | class.version | | | 
-| class.superclasses.definitions | NDI_definition_location of definitions of the superclasses that comprise this document | | |
+| class.superclasses.definition | Array of NDI_definition_locations of definitions of the superclasses that comprise this document | | |
+| class.superclasses.version | Array of versions of the superclasses that comprise this document | | |
 
 
 Other field:
