@@ -24,4 +24,4 @@ Other field:
 
 | Property | description | comments |
 | --- | --- | --- |
-| Properties | JSON data with the other properties of the document | |
+| Properties | JSON data with the other properties of the document | Must have field class.property_list_name for this class and all super classes |
