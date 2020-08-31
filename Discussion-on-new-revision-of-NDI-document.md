@@ -35,6 +35,9 @@ Other field:
 - **Cross-database reference**: How to do it best? Referencing isn't the problem, but resolving links is.
 - **When do we validate?**: At creation? At another step, such as committing?
 - **Dependencies**: How to handle situation where a document that another document depends on is updated to a new version?
+- **User-created documents**: If a user creates a document class and make a permissive validator, is there any concern that he/she could fill a database with something dangerous? Clearly, they could fill their own database with garbage, but could they fill other people's databases with garbage? I can't think of a way that they could. An archive could require that the document type and schema be part of a particular distribution.
+
+
 
 
 
