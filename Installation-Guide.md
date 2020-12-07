@@ -9,3 +9,7 @@
     `cd ~/Desktop`
 
     `ndi_install`
+
+
+
+For full documentation, please see https://vh-lab.github.io/NDI-matlab/
